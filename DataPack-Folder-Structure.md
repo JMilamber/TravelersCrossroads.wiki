@@ -21,7 +21,7 @@ data
 
 Replace "pack_name" with your data pack namespace.
 ***
-# Overwriting the mod's PathStyles and StructureOffsets
+# Overwriting mod files
 
 ## Folder Structure
 ```
