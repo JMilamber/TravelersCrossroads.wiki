@@ -5,8 +5,8 @@ There are also plenty of good tutorials on youtube.
 
 ***
 # Adding new PathStyles and StructureOffsets
-PathStyle and StructureOffsets are two datapack registries unique to TravelersCrossroads.
-PathStyle files change how paths in certain biomes look, and what formula is used to set the blocks of the path.
+PathStyle and StructureOffsets are two datapack registries unique to TravelersCrossroads.  
+PathStyle files change how paths in certain biomes look, and what formula is used to set the blocks of the path.  
 StructureOffset files change how far from a structure's origin the path ends. The offset is in blocks.
 
 ## Folder Structure
