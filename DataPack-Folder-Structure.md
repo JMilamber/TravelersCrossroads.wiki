@@ -20,16 +20,58 @@ data
 ```
 
 Replace "pack_name" with your data pack namespace.
+
 ***
+
 # Overwriting mod files
 
 ## Folder Structure
 ```
 data
 └───travelers_crossroads
-    └───travelers_crossroads
-        ├───path_style
-        └───structure_offset
+    ├───advancement
+    |   └───recipes
+    |       └───misc
+    |           └───cairn.json
+    ├───loot_table
+    |   └───blocks
+    |       └───cairn.json
+    ├───neoforge
+    |   └───biome_modifier
+    |       └───path_start_biomes.json
+    ├───recipe
+    |   └───cairn.json
+    ├───tags
+    |   ├───block
+    |   |   ├───biome
+    |   |   |   └───path_start_avoid_biome.json
+    |   |   └───structure
+    |   |       ├───default_offset_structures.json
+    |   |       ├───mansion_offset_structures.json
+    |   |       ├───path_structures.json
+    |   |       ├───village_offset_structures.json
+    |   |       └───zero_offset_structures.json
+    |   └───worldgen
+    |       ├───sparse_gravel_style.json
+    |       └───stone_bricks_style.json
+    ├───travelers_crossroads
+    |   ├───path_style
+    |   |   ├───default_style.json
+    |   |   ├───desert_style.json
+    |   |   ├───rustic_style.json
+    |   |   ├───sparse_gravel_style.json
+    |   |   └───stone_bricks_style.json
+    |   └───structure_offset
+    |       ├───default_offset.json
+    |       ├───mansion_offset.json
+    |       ├───village_offset.json
+    |       └───zero_offset.json
+    └───worldgen
+        ├───configured_feature
+        |   └───configured_road.json
+        └───placed_feature
+            └───placed_road.json
+
 ```
 
 ## Base files and their contents
