@@ -22,6 +22,5 @@ This takes into account the path offset.
 Structures can be found up to 30 chunks away from the path's origin.
 The structures that can be pathed to can be found in the structure tag "path_structures"
 
-There is also a list that can be added to in the mods config file for ease of use.
 
 
