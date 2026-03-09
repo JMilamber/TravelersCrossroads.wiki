@@ -46,17 +46,18 @@ data
     |   └───cairn.json
     ├───tags
     |   ├───block
-    |   |   ├───biome
-    |   |   |   └───path_start_avoid_biome.json
+    |   |   ├───path_above.json
+    |   |   └───path_below.json
+    |   └───worldgen
+    |   |   └───biome
+    |   |   |   ├───has_stone_bricks_path.json
+    |   |   |   ├───path_start_avoid_biome.json
     |   |   └───structure
     |   |       ├───default_offset_structures.json
     |   |       ├───mansion_offset_structures.json
     |   |       ├───path_structures.json
     |   |       ├───village_offset_structures.json
     |   |       └───zero_offset_structures.json
-    |   └───worldgen
-    |       ├───sparse_gravel_style.json
-    |       └───stone_bricks_style.json
     ├───travelers_crossroads
     |   ├───path_style
     |   |   ├───default_style.json
@@ -76,3 +77,11 @@ data
             └───placed_road.json
 
 ```
+
+## Using worldgen mods
+The path_start_avoid_biome tag can be used to prevent the path from starting its generation in certain biomes (base use is avoiding starting in water).
+
+The path_above and path_below block tags may need to be updated with blocks form the various new biomes introduced by your worldgen mod.
+* Typical path_above values are air (always), non-solid blocks (bushes, grass, flowers, snow etc) as well as solid blocks (tree logs).
+* Typical path_below values are blocks that the make up the top layer of solid blocks in a biome (dirt, sand, gravel, stone, terracotta, etc)
+ 
